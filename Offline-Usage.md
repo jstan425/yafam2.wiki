@@ -1,4 +1,4 @@
-Disclaimer: _We don't support offline (aka pirated players) but this page is created for a group of friend who wished to play with me on a private server!
+Disclaimer: _We don't support offline (aka pirated players) but this page is created for a group of friend who wished to play with me on a private server!_
 
 1. Head to [Adoptium Java](https://adoptium.net/en-GB/temurin/releases/?os=windows&arch=x64&package=jre) to download JRE 21
 ![Java JRE21](https://files.catbox.moe/l37pph.png)
